@@ -23,10 +23,10 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,padding,backdrop-filter,border-color] duration-300 border-b ${
         scrolled
-          ? 'bg-[#0A0A0A]/90 backdrop-blur-md border-b border-gold/20 py-3'
-          : 'bg-gradient-to-b from-[#0A0A0A]/90 to-transparent py-5'
+          ? 'bg-[#0A0A0A]/95 backdrop-blur-md border-gold/20 py-3'
+          : 'bg-gradient-to-b from-[#0A0A0A]/85 via-[#0A0A0A]/40 to-transparent border-transparent py-5'
       }`}
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between">

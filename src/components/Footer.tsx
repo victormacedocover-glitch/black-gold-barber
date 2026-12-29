@@ -103,7 +103,10 @@ export default function Footer() {
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">
           <p>© {new Date().getFullYear()} BLACK GOLD BARBER. Todos os direitos reservados.</p>
-          <p className="text-neutral-600">Projeto demonstrativo de portfólio — dados fictícios.</p>
+          <p className="text-neutral-500 tracking-wide">
+            Site desenvolvido por{' '}
+            <span className="text-gold/90 font-medium tracking-[0.12em]">WEB NOVA</span>
+          </p>
         </div>
       </div>
     </footer>
